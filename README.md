@@ -534,7 +534,51 @@ Focused on Laravel-based backend development, API building, deployment, and end-
 </table>
 
 <br/>
+<table width="100%">
+<tr>
 
+<td width="55%" valign="middle" align="left">
+
+### 🌍 <a href="https://wayfarer-travel-planner.streamlit.app/" target="_blank">Wayfarer AI Travel Planner</a>
+
+**AI-Powered Travel Planning & Personalized Itinerary System**
+
+* Personalized trip planning by destination, dates, budget, party size, and travel style
+* LangGraph multi-agent workflow for flight research, hotel discovery, and itinerary planning
+* Route-matched flight research with AviationStack and hotel search with Tavily
+* Groq-generated day-by-day itineraries and final trip summaries
+* Estimated budget breakdown for flights, stays, food, transport, and activities
+* PostgreSQL trip history with saved-trip loading and updates
+* Interactive destination and itinerary map with weather forecasts
+* PDF and Markdown travel-plan downloads
+* Responsive Streamlit interface with quick-start destinations and trip prompts
+
+<a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python"/></a> <a href="https://streamlit.io/" target="_blank"><img src="https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"/></a> <a href="https://www.langchain.com/langgraph" target="_blank"><img src="https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logoColor=1C3C3C" alt="LangGraph"/></a> <a href="https://groq.com/" target="_blank"><img src="https://img.shields.io/badge/Groq-0d1117?style=flat-square&logoColor=F55036" alt="Groq"/></a> <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/></a> <a href="https://www.tavily.com/" target="_blank"><img src="https://img.shields.io/badge/Tavily_Search-0d1117?style=flat-square&logoColor=5B5BD6" alt="Tavily"/></a> <a href="https://aviationstack.com/" target="_blank"><img src="https://img.shields.io/badge/AviationStack-0d1117?style=flat-square&logoColor=00A3E0" alt="AviationStack"/></a>
+
+<div>
+<a href="https://wayfarer-travel-planner.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/🔗_LIVE_SITE-0d1117?style=flat-square&labelColor=000000&color=0d1117" alt="Live site"/></a>
+&nbsp;
+<a href="https://github.com/sumaya76/AI-taravel-Planner-main" target="_blank"><img src="https://img.shields.io/badge/💻_SOURCE_CODE-000000?style=flat-square&labelColor=00d4ff&color=00d4ff&textColor=000000" alt="Source code"/></a>
+</div>
+
+</td>
+
+<td width="45%" valign="middle" align="center">
+  <a href="https://wayfarer-travel-planner.streamlit.app/" target="_blank">
+    <img
+      width="100%"
+      src="https://drive.google.com/uc?export=view&id=1nH4gt6qxQ5iQbasWaqQ-qwxsez0aasZG"
+      alt="Wayfarer AI Travel Planner"
+    />
+  </a>
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+>
 <!-- ══════════════════════════════════════════════════════════
      PROJECT 5 — PropoSign
 ═══════════════════════════════════════════════════════════ -->
